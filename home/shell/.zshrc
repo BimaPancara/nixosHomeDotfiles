@@ -20,4 +20,4 @@ fi
 alias xilinx='nix develop --no-write-lock-file github:nix-community/nix-environments#xilinx-vitis'
 alias check='nix flake check ~/nix-config/'
 alias rebuild='sudo nixos-rebuild switch --flake ~/nix-config#Schicksal'
-alias update='nix flake update ~/nix-config/'
+alias update='nix flake update ~/nix-config'
