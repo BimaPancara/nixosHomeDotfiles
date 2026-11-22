@@ -7,5 +7,8 @@
 
     # Text editor
     featherpad
+
+    # Word Document
+    libreoffice
   ];
 }
