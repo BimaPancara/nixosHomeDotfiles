@@ -8,7 +8,7 @@
     # Text editor
     featherpad
 
-    # Unzip
-    unzip
+    # Word Document
+    libreoffice
   ];
 }

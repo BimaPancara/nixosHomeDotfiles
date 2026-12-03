@@ -4,6 +4,11 @@
   environment.systemPackages = with pkgs; [
     virtiofsd
 
+    # Nix helper - nicer interface for nixos-rebuild
+    nh               # nix helper (nh os switch, nh clean all, etc.)
+    nix-index        # nix-index database
+    comma            # fast package search and install (comma <pkg>)
+
     # Hardware inspection
     usbutils       # lsusb
     pciutils       # lspci
@@ -23,9 +28,13 @@
     gzip
     bzip2
     xz
+    unzip
+    p7zip
+    unrar
     which
     file
     tree
+    git            # Version control (system-wide)
 
     # Process and performance monitoring
     procps         # ps, top, free, uptime
@@ -53,5 +62,24 @@
     ripgrep        # rg
     fd             # fd
     jq             # JSON processing
+
+    # Recovery tools - for when the system is in a bad state
+    bash           # Recovery shell (more compatible than zsh)
+    gdb            # Debugging crashes
+    inetutils      # Basic network tools
+    iotop          # I/O monitoring
+    iw             # Wireless configuration
+    lynx           # Text browser for offline docs
+    man-pages      # Local documentation
+    openssl        # Encryption/certificates
+    pv             # Progress indicator for pipes
+    screen         # Terminal multiplexer
+    sg3_utils      # SCSI/low-level disk tools
+    socat          # Network relay/debugging
+    units          # Unit conversion
+    unixtools.route  # Routing table
+    vim            # Editor for recovery
+    wget           # Download without network deps
+    wirelesstools  # Legacy wireless tools
   ];
 }
