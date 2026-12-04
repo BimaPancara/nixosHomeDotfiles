@@ -10,5 +10,6 @@
 
     # Word Document
     libreoffice
+    qalculate-qt
   ];
 }

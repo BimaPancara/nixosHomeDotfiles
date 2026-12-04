@@ -7,6 +7,7 @@
     foot
     fuzzel
     firefox
+    tor-browser
   ];
 
   # Enable Noctalia
