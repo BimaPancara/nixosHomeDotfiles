@@ -2,6 +2,8 @@
 
 {
   home.packages = with pkgs; [
+    discord
+
     # Window manager satellite
     xwayland-satellite
 
@@ -11,5 +13,10 @@
     # Word Document
     libreoffice
     qalculate-qt
+
+    # VNC viewer
+    tigervnc
+    xorg-server
+    xinit
   ];
 }

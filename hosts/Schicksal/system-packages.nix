@@ -3,7 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     virtiofsd
-
+   
     # Nix helper - nicer interface for nixos-rebuild
     nh               # nix helper (nh os switch, nh clean all, etc.)
     nix-index        # nix-index database

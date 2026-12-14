@@ -1,6 +1,42 @@
 { config, pkgs, lib, ... }:
 
 {
+  # Tailscale
+  services.tailscale.enable = true;
+  
+ # SSH Access
+  services.openssh = {
+    enable = true;
+    ports = [ 22 ];
+    settings = {
+      PermitRootLogin = "no";
+      PasswordAuthentication = true;
+      PubkeyAuthentication = true;
+    };
+  };
+
+  # X Server
+  services.xserver = {
+    enable = true;
+    displayManager.startx.enable = true;
+    modules = with pkgs; [
+      xorg.xf86inputlibinput
+    ];
+  };
+  
+  services.xserver.inputClassSections = [
+    ''
+      Identifier "libinput"
+      MatchIsPointer "on"
+      MatchIsKeyboard "on"
+      Driver "libinput"
+    ''
+  ];
+
+  # VNC Server for Wayland (wayvnc)
+  # Note: wayvnc must be started manually per-session
+  environment.systemPackages = with pkgs; [ wayvnc ];
+
   # Xwayland
   programs.xwayland.enable = true;
 
